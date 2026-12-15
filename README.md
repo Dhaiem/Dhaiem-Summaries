@@ -8,7 +8,7 @@
 
 اختر المادة، حمّل الفصل وافتحه في المتصفح. تقدر تجرّب أسئلة المراجعة هنا وتكشف الإجابة بعد ما تحل.
 
-[ECON 102](#econ-102) · [MGT 310](#mgt-310) · [MGT 311](#mgt-311) · [MIS 250](#mis-250) · [Download all ↓](https://github.com/Dhaiem/Dhaiem-Summaries/archive/refs/heads/main.zip)
+[ECON 102](#econ-102) · [MGT 310](#mgt-310) · [MIS 250](#mis-250) · [Download all ↓](https://github.com/Dhaiem/Dhaiem-Summaries/archive/refs/heads/main.zip)
 
 </div>
 
@@ -22,9 +22,9 @@ Select a picture for the full screenshot, or jump to a course to try a question.
 |:---:|:---:|
 | ![Expenditure multiplier](assets/previews/ECON102-Ch28.png) | ![Team coordination](assets/previews/MGT310-Ch11.png) |
 
-| [MGT 311 · الأسهم والسندات](#mgt-311) | [MIS 250 · The bullwhip effect](#mis-250) |
+| [ECON 102 · Interest rates](#interest-rates) | [MIS 250 · The bullwhip effect](#mis-250) |
 |:---:|:---:|
-| ![الأسهم والسندات](assets/previews/MGT311-Final-EX.png) | ![The bullwhip effect](assets/previews/MIS250-Ch09.png) |
+| ![Real rate and inflation simulator](assets/previews/ECON102-Ch31.png) | ![The bullwhip effect](assets/previews/MIS250-Ch09.png) |
 
 ## ECON 102
 
@@ -53,6 +53,19 @@ Select the 0.50 slope in the simulator. What happens to the multiplier?
 
 </details>
 
+### Interest rates
+
+**Chapter 31 · Monetary policy** — In the simulator, the real interest rate stays at 2%. Inflation falls from 6% to 2%. What happens to the nominal rate?
+
+<details>
+<summary>Reveal answer · اكشف الإجابة</summary>
+
+**It drops from 8% to 4%.** The chapter uses the approximation nominal rate ≈ real rate + inflation. That gives 2% + 6% = 8% before the change and 2% + 2% = 4% afterward.
+
+جرّب خيار **Zero inflation** في محاكي الفصل 31. كم يصير المعدل الاسمي إذا بقي المعدل الحقيقي عند 2%؟
+
+</details>
+
 [↑ Study samples](#study-samples)
 
 ## MGT 310
@@ -76,29 +89,6 @@ A designer hands a layout to a developer, who passes the build to a tester. Whic
 **Sequential.** Each person needs the previous person’s output. A delay in design can hold up the whole team.
 
 Switch from Sequential to Pooled and compare the workflow arrows.
-
-</details>
-
-[↑ Study samples](#study-samples)
-
-## MGT 311
-
-**Saudi Commercial Law** · [Topic index · فهرس المواضيع](courses/MGT311/)
-
-| Chapter | Topic | Study file |
-|:--:|---|---|
-| Final | [Saudi Commercial Law — Companies](MGT311-Final-EX.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT311-Final-EX.html) |
-
-**Final · الأسهم والسندات**
-
-بحسب ملخص الشركات، من يُعدّ شريكًا في الشركة ومن يُعدّ دائنًا لها؟
-
-<details>
-<summary>اكشف الإجابة</summary>
-
-**حامل السهم شريك، وحامل السند دائن.** السهم يمثل حصة في الملكية، والسند يمثل دينًا على الشركة.
-
-راجع مخطط الأوراق المالية في القسم السادس، ثم جرّب بطاقات المراجعة.
 
 </details>
 
