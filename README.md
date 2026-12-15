@@ -2,132 +2,137 @@
 
 ![Dhaiem Summaries](assets/banner.svg)
 
-# Dhaiem Summaries | ملخصات دحيم
+# ملخصات دحيم
 
-**A bilingual study library for KFUPM students.**
+**Arabic explanations with English course terms, interactive examples and practice quizzes.**
 
-ملخصات دراسية باللغة العربية مع المصطلحات الإنجليزية، مرتبة حسب المادة والفصل.
+اختر المادة، حمّل الفصل وافتحه في المتصفح. تقدر تجرّب أسئلة المراجعة هنا وتكشف الإجابة بعد ما تحل.
 
-[Browse courses](#course-library) · [Study samples](#study-samples) · [How to use](#how-to-use)
-
-![Course overview](assets/courses.svg)
+[ECON 102](#econ-102) · [MGT 310](#mgt-310) · [MGT 311](#mgt-311) · [MIS 250](#mis-250) · [Download all ↓](https://github.com/Dhaiem/Dhaiem-Summaries/archive/refs/heads/main.zip)
 
 </div>
 
-## Course library
-
-Select a course to expand its chapter list. **Source** opens the HTML file on GitHub; download and open it in your browser to use the study page.
-
-<details>
-<summary><b>ECON 102 — Economics</b> · 7 resources</summary>
-
-| Chapter | Topic | File |
-|---|---|---|
-| 24 | Finance, Saving, and Investment | [Source](index.html) |
-| 25 | Money, the Price Level, and Inflation | [Source](index2.html) |
-| 27 | Aggregate Supply and Aggregate Demand | [Source](index1.html) |
-| 28 | Expenditure Multipliers | [Source](ECON102-Ch28.html) |
-| 29 | The Business Cycle, Inflation, and Deflation | [Source](ECON102-Ch29.html) |
-| 30 | Fiscal Policy | [Source](ECON102-Ch30.html) |
-| 31 | Monetary Policy | [Source](ECON102-Ch31.html) |
-
-</details>
-
-<details>
-<summary><b>MGT 310 — Organizational Behavior</b> · 4 resources</summary>
-
-| Chapter | Topic | File |
-|---|---|---|
-| 09 | Personality and Cultural Values | [Source](MGT310-Ch09.html) |
-| 10 | Ability | [Source](MGT310-Ch10.html) |
-| 11 | Teams: Characteristics and Diversity | [Source](MGT310-Ch11.html) |
-| 12 | Teams: Processes and Communication | [Source](MGT310-Ch12.html) |
-
-</details>
-
-<details>
-<summary><b>MGT 311 — Saudi Commercial Law</b> · 1 resources</summary>
-
-| Chapter | Topic | File |
-|---|---|---|
-| Final | Saudi Commercial Law — Companies | [Source](MGT311-Final-EX.html) |
-
-</details>
-
-<details>
-<summary><b>MIS 250 — Information Systems</b> · 5 resources</summary>
-
-| Chapter | Topic | File |
-|---|---|---|
-| 08 | Securing Information Systems | [Source](MIS250-Ch08.html) |
-| 09 | Enterprise Applications (ERP, SCM, CRM) | [Source](MIS250-Ch09.html) |
-| 10 | E-commerce: Digital Markets, Digital Goods | [Source](MIS250-Ch10.html) |
-| 11 | Improving Decision Making & Managing AI | [Source](MIS250-Ch11.html) |
-| 12 | Business Case & Managing Projects | [Source](MIS250-Ch12.html) |
-
-</details>
+**Start here** — Choose **Download** for one chapter and open the saved HTML file in your browser. For the full collection, extract the ZIP first. Each course’s topic index lists the Arabic section titles in study order.
 
 ## Study samples
 
-![Illustrative economics concept](assets/sample.svg)
+Select a picture for the full screenshot, or jump to a course to try a question.
 
-These original mini-examples illustrate topics in the library; they are not screenshots or verbatim extracts.
+| [ECON 102 · Expenditure multiplier](#econ-102) | [MGT 310 · Team coordination](#mgt-310) |
+|:---:|:---:|
+| ![Expenditure multiplier](assets/previews/ECON102-Ch28.png) | ![Team coordination](assets/previews/MGT310-Ch11.png) |
 
-<details><summary><b>ECON 102 · Test yourself: multiplier</b></summary>
+| [MGT 311 · الأسهم والسندات](#mgt-311) | [MIS 250 · The bullwhip effect](#mis-250) |
+|:---:|:---:|
+| ![الأسهم والسندات](assets/previews/MGT311-Final-EX.png) | ![The bullwhip effect](assets/previews/MIS250-Ch09.png) |
 
-If MPC is 0.8 in a simple economy without taxes or imports, what is the expenditure multiplier?
+## ECON 102
 
-<details><summary>Reveal answer</summary>
+**Economics** · [Topic index · فهرس المواضيع](courses/ECON102/)
 
-5, because 1 / (1 − 0.8) = 5.
+| Chapter | Topic | Study file |
+|:--:|---|---|
+| 24 | [Finance, Saving, and Investment](index.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/index.html) |
+| 25 | [Money, the Price Level, and Inflation](index2.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/index2.html) |
+| 27 | [Aggregate Supply and Aggregate Demand](index1.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/index1.html) |
+| 28 | [Expenditure Multipliers](ECON102-Ch28.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/ECON102-Ch28.html) |
+| 29 | [The Business Cycle, Inflation, and Deflation](ECON102-Ch29.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/ECON102-Ch29.html) |
+| 30 | [Fiscal Policy](ECON102-Ch30.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/ECON102-Ch30.html) |
+| 31 | [Monetary Policy](ECON102-Ch31.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/ECON102-Ch31.html) |
 
-</details>
+**28 · Expenditure multiplier**
 
-[Explore Chapter 28](ECON102-Ch28.html)
-</details>
+If the AE slope is 0.75 and investment rises by $0.5 trillion, how much does equilibrium GDP rise?
 
-<details><summary><b>MIS 250 · Test yourself: enterprise systems</b></summary>
+<details>
+<summary>Reveal answer</summary>
 
-Which system focuses on managing customer relationships: ERP, SCM or CRM?
+**$2 trillion.** The multiplier is 1 ÷ (1 − 0.75) = 4. Multiply the initial $0.5 trillion by 4.
 
-<details><summary>Reveal answer</summary>
-
-CRM — Customer Relationship Management.
-
-</details>
-
-[Explore Chapter 9](MIS250-Ch09.html)
-</details>
-
-<details><summary><b>MGT 310 · Test yourself: teams</b></summary>
-
-What is the difference between team characteristics and team processes?
-
-<details><summary>Reveal answer</summary>
-
-Characteristics describe the team's composition and structure; processes describe how members interact and work together.
+Select the 0.50 slope in the simulator. What happens to the multiplier?
 
 </details>
 
-[Explore Chapter 11](MGT310-Ch11.html) · [Chapter 12](MGT310-Ch12.html)
+[↑ Study samples](#study-samples)
+
+## MGT 310
+
+**Organizational Behavior** · [Topic index · فهرس المواضيع](courses/MGT310/)
+
+| Chapter | Topic | Study file |
+|:--:|---|---|
+| 09 | [Personality and Cultural Values](MGT310-Ch09.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch09.html) |
+| 10 | [Ability](MGT310-Ch10.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch10.html) |
+| 11 | [Teams: Characteristics and Diversity](MGT310-Ch11.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch11.html) |
+| 12 | [Teams: Processes and Communication](MGT310-Ch12.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch12.html) |
+
+**11 · Team coordination**
+
+A designer hands a layout to a developer, who passes the build to a tester. Which type of task interdependence fits?
+
+<details>
+<summary>Reveal answer</summary>
+
+**Sequential.** Each person needs the previous person’s output. A delay in design can hold up the whole team.
+
+Switch from Sequential to Pooled and compare the workflow arrows.
+
 </details>
 
-## How to use
+[↑ Study samples](#study-samples)
 
-1. Choose your course and chapter above.
-2. Download the HTML file using GitHub's download control and open it in a browser.
-3. Review the material, recall the concepts without looking, and revisit weak areas.
+## MGT 311
 
-## Repository organization
+**Saudi Commercial Law** · [Topic index · فهرس المواضيع](courses/MGT311/)
 
-All original HTML files remain at their existing paths to preserve shared links. The three legacy index files are ECON 102 chapters 24, 27 and 25 respectively. The course catalog above provides a logical organization of every resource.
+| Chapter | Topic | Study file |
+|:--:|---|---|
+| Final | [Saudi Commercial Law — Companies](MGT311-Final-EX.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT311-Final-EX.html) |
 
-- `assets/` — original README illustrations
-- `README.md` — course catalog and study samples
-- Root HTML files — original study materials
+**Final · الأسهم والسندات**
 
-> Independent student study resources, not official KFUPM course materials. Check current instructor coverage and official materials before exams.
+بحسب ملخص الشركات، من يُعدّ شريكًا في الشركة ومن يُعدّ دائنًا لها؟
 
----
+<details>
+<summary>اكشف الإجابة</summary>
 
-<div align="center">Made for learning · Dhaiem | دحيم</div>
+**حامل السهم شريك، وحامل السند دائن.** السهم يمثل حصة في الملكية، والسند يمثل دينًا على الشركة.
+
+راجع مخطط الأوراق المالية في القسم السادس، ثم جرّب بطاقات المراجعة.
+
+</details>
+
+[↑ Study samples](#study-samples)
+
+## MIS 250
+
+**Information Systems** · [Topic index · فهرس المواضيع](courses/MIS250/)
+
+| Chapter | Topic | Study file |
+|:--:|---|---|
+| 08 | [Securing Information Systems](MIS250-Ch08.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MIS250-Ch08.html) |
+| 09 | [Enterprise Applications (ERP, SCM, CRM)](MIS250-Ch09.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MIS250-Ch09.html) |
+| 10 | [E-commerce: Digital Markets, Digital Goods](MIS250-Ch10.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MIS250-Ch10.html) |
+| 11 | [Improving Decision Making & Managing AI](MIS250-Ch11.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MIS250-Ch11.html) |
+| 12 | [Business Case & Managing Projects](MIS250-Ch12.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MIS250-Ch12.html) |
+
+**09 · The bullwhip effect**
+
+In this simulation, customer demand rises by 5% and upstream orders rise by 63%. How large is the amplification?
+
+<details>
+<summary>Reveal answer</summary>
+
+**12.6 times.** Divide 63 by 5. Small changes in demand can lead to much larger changes in supplier orders.
+
+Turn on real-time information sharing and compare the last bar.
+
+</details>
+
+[↑ Study samples](#study-samples)
+
+## File names
+
+For offline use, ECON 102 chapters **24**, **25** and **27** are `index.html`, `index2.html` and `index1.html` respectively. The other files include the course code and chapter or final in their names.
+
+Student-made study materials. Check your instructor’s current slides and exam coverage.
