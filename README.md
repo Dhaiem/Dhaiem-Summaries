@@ -4,15 +4,25 @@
 
 # ملخصات دحيم
 
-**Arabic explanations with English course terms, interactive examples and practice quizzes.**
+**20 chapter guides for KFUPM students · شرح عربي ومصطلحات إنجليزية**
 
-اختر المادة، حمّل الفصل وافتحه في المتصفح. تقدر تجرّب أسئلة المراجعة هنا وتكشف الإجابة بعد ما تحل.
+**[افتح منصة المذاكرة · Open Study Hub ↗](https://dhaiem.github.io/Dhaiem-Summaries/study.html)**
+
+ابحث عن فصلك، اختبر نفسك، وعلّم الفصول اللي خلصت مراجعتها.
 
 [ECON 102](#econ-102) · [MGT 310](#mgt-310) · [MIS 250](#mis-250) · [Download all ↓](https://github.com/Dhaiem/Dhaiem-Summaries/archive/refs/heads/main.zip)
 
 </div>
 
-**Start here** — Choose **Download** for one chapter and open the saved HTML file in your browser. For the full collection, extract the ZIP first. Each course’s topic index lists the Arabic section titles in study order.
+## Choose a course
+
+| Course | What you can review | Chapters |
+|---|---|---:|
+| [ECON 102](#econ-102) | Inflation, economic models, and policy | 7 |
+| [MGT 310](#mgt-310) | Teams, leadership, structure, and culture | 8 |
+| [MIS 250](#mis-250) | Enterprise systems, e-commerce, and AI | 5 |
+
+Use the study hub to open chapters in your browser. To study offline, choose **Download** next to a chapter and open the saved HTML file.
 
 ## Study samples
 
@@ -78,6 +88,10 @@ Select the 0.50 slope in the simulator. What happens to the multiplier?
 | 10 | [Ability](MGT310-Ch10.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch10.html) |
 | 11 | [Teams: Characteristics and Diversity](MGT310-Ch11.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch11.html) |
 | 12 | [Teams: Processes and Communication](MGT310-Ch12.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch12.html) |
+| 13 | [Leadership: Power & Negotiation](MGT310-Ch13.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch13.html) |
+| 14 | [Leadership: Styles & Behaviors](MGT310-Ch14.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch14.html) |
+| 15 | [Organizational Structure](MGT310-Ch15.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch15.html) |
+| 16 | [Organizational Culture](MGT310-Ch16.html) | [Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch16.html) |
 
 **11 · Team coordination**
 

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ملخصات دحيم لطلاب KFUPM. ابحث عن فصلك، جرّب اختبارًا سريعًا، وتابع مذاكرتك.">
+<title>ملخصات دحيم | Dhaiem Study Hub</title>
+<style>
+:root{color-scheme:dark;--bg:#11101c;--surface:#1d1a2e;--line:#413953;--ink:#faf7ff;--muted:#c1b8d4;--accent:#e2d0ff;--mint:#9cf5d6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 90% 0%,#3c245d 0,transparent 35rem),var(--bg);color:var(--ink);font:1rem/1.65 system-ui,Tahoma,sans-serif}
+a{color:var(--accent)}button,input{font:inherit}button,.action{border:1px solid var(--line);border-radius:.8rem;padding:.55rem .85rem;background:var(--surface);color:var(--ink);cursor:pointer;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--mint);outline-offset:3px}[aria-pressed=true],.primary{background:var(--accent);color:#211535;border-color:var(--accent)}
+.wrap{width:min(1120px,calc(100% - 2rem));margin:auto}header,nav,.actions,.filters,.section-title{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}header,.section-title{justify-content:space-between}header{padding-block:1.2rem}
+.brand{font-weight:800;text-decoration:none;color:var(--ink)}nav a{text-decoration:none;padding:.25rem}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.7rem,8vw,5.7rem);line-height:1.08;letter-spacing:-.04em}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.83fr);gap:2rem;align-items:center;padding-block:clamp(2rem,7vw,5rem) 3rem}
+.hero p{color:var(--muted);margin:.85rem 0 1.25rem;max-width:44ch}.hero small,.eyebrow{color:var(--mint);font-weight:700}
+.hero-preview{display:block;color:inherit;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:1.3rem;overflow:hidden;box-shadow:0 15px 60px #0006}
+.hero-preview img{display:block;width:100%;height:auto}.hero-preview span{display:block;padding:.75rem 1rem}
+section{margin-block:1rem 3rem;scroll-margin-top:1rem}.search{display:block;width:100%;border-radius:.9rem;border:1px solid var(--line);padding:.8rem 1rem;background:var(--surface);color:var(--ink);margin-block:.8rem}
+.search::placeholder{color:var(--muted)}.listing,.quiz-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.75rem;margin-top:1rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:1rem;display:flex;flex-direction:column;gap:.65rem}
+.card .actions{margin-top:auto}.card h3{font-size:1.12rem;line-height:1.35}.card details{color:var(--muted)}.card details ol{padding-inline-start:1.35rem}.card summary{cursor:pointer}
+.muted,footer{color:var(--muted)}.card button[aria-pressed=true]{background:var(--mint);color:#12251e;border-color:var(--mint)}
+fieldset{min-width:0}legend{padding-inline:.3rem;color:var(--mint)}.option{display:flex;gap:.55rem;align-items:baseline;cursor:pointer;padding:.25rem}.feedback{color:var(--mint);min-height:1.65em}footer{padding-block:1rem 2rem;border-top:1px solid var(--line)}[hidden]{display:none!important}
+@media(max-width:650px){.hero{grid-template-columns:1fr;gap:1.25rem}.hero-preview{max-width:30rem}}
+</style>
+</head>
+<body id="top">
+<header class="wrap">
+<a class="brand" href="#top">ملخصات دحيم</a>
+<nav aria-label="أقسام الصفحة"><a href="#library">الفصول</a><a href="#quiz">اختبر نفسك</a><a href="https://github.com/Dhaiem/Dhaiem-Summaries">GitHub</a></nav>
+</header>
+<main class="wrap">
+<div class="hero">
+<div>
+<small>مكتبة مذاكرة لطلاب KFUPM</small>
+<h1>ملخصات دحيم</h1>
+<p>راجع شرح الفصل بالعربي مع المصطلحات بالإنجليزي، وجرّب المحاكيات والاختبارات الموجودة في الملخصات.</p>
+<div class="actions"><a class="action primary" href="#library">تصفح الفصول</a><a class="action" href="#quiz">جرّب اختبار سريع</a></div>
+</div>
+<a class="hero-preview" href="ECON102-Ch31.html#lab31-1">
+<img src="assets/previews/ECON102-Ch31.png" alt="معاينة محاكي الفائدة والتضخم في الفصل 31" width="952" height="397">
+<span>جرّب محاكي الفائدة والتضخم <bdi>↗ ECON 102</bdi></span>
+</a>
+</div>
+
+<section id="library" aria-labelledby="library-title">
+<div class="section-title"><h2 id="library-title">وش تبي تراجع؟</h2><p id="progress" class="muted" role="status"></p></div>
+<label for="search">ابحث بالموضوع أو رقم الفصل</label>
+<input class="search" type="search" id="search" placeholder="مثال: التضخم، Leadership، أو MGT 310">
+<div class="filters" aria-label="تصفية حسب المادة">
+<button type="button" data-course="all" aria-pressed="true">كل المواد</button>
+<button type="button" data-course="ECON 102" aria-pressed="false">ECON 102</button>
+<button type="button" data-course="MGT 310" aria-pressed="false">MGT 310</button>
+<button type="button" data-course="MIS 250" aria-pressed="false">MIS 250</button>
+<button type="button" id="pending" aria-pressed="false">المتبقي فقط</button>
+</div>
+<p id="result" class="muted" role="status"></p>
+<div class="listing" id="chapters"></div>
+<noscript>تقدر تتصفح كل الفصول من <a href="https://github.com/Dhaiem/Dhaiem-Summaries#readme">فهرس GitHub</a>.</noscript>
+</section>
+<section id="quiz" aria-labelledby="quiz-title">
+<div class="section-title"><h2 id="quiz-title">اختبار سريع</h2><p id="score" class="muted" role="status">٠ من ٣</p></div>
+<p class="muted">اختر إجابتك وشوف التفسير فورًا.</p>
+<div class="quiz-grid" id="questions"></div>
+</section>
+</main>
+<footer class="wrap">ملخصات طلابية للمراجعة. تأكد من تغطية الاختبار مع مدرس المادة.</footer>
+<script id="catalog" type="application/json">[{"course": "ECON 102", "number": "24", "title": "Finance, Saving, and Investment", "file": "index.html", "sections": ["التمويل، رأس المال، والاستثمار الصافي", "الأسواق المالية الثلاثة والمؤسسات", "مصادر تمويل الاستثمار والادخار القومي", "القيمة الحالية (PV) وصافي القيمة (NPV)", "الإعسار والسيولة وأسعار السندات", "الطلب على الأموال (DLF): الحركة vs الإزاحة", "عرض الأموال (SLF) ومحركاته الأربعة", "التوازن وتقلبات السوق", "الفائض والعجز الحكومي وريكاردو-بارو"]}, {"course": "ECON 102", "number": "25", "title": "Money, the Price Level, and Inflation", "file": "index2.html", "sections": ["تعريف النقود، M1 و M2، وفخ البطاقات", "المؤسسات الإيداعية وأصول البنوك", "البنك المركزي (CNB) وعمليات السوق المفتوحة", "خلق النقود ومضاعف النقود (mm)", "الطلب على النقود (MD) ومحركاته الثلاثة", "منحنيات عرض النقود الثلاثة (MSB, MSR, MSM)", "توازن سوق النقود: القصير vs الطويل", "نظرية كمية النقود (MV = PY)", "تكاليف التضخم الاجتماعية الأربع"]}, {"course": "ECON 102", "number": "27", "title": "Aggregate Supply and Aggregate Demand", "file": "index1.html", "sections": ["نموذج AS-AD وكمية العرض", "العرض الكلي طويل الأجل LAS", "العرض الكلي قصير الأجل SAS", "محركات إزاحة LAS و SAS", "الطلب الكلي AD وانحداره", "محركات إزاحة AD والقاعدة الذهبية", "التوازن قصير وطويل الأجل", "النمو الاقتصادي والتضخم", "الدورة الاقتصادية وفجوات الناتج", "صدمات الطلب والركود التضخمي", "الكلاسيكية والكينزية والنقدية"]}, {"course": "ECON 102", "number": "28", "title": "Expenditure Multipliers", "file": "ECON102-Ch28.html", "sections": ["الأسعار الثابتة والنموذج الكينزي", "دالة الاستهلاك والادخار وخط 45°", "الميول الحدية MPC و MPS و MPI", "منحنى الإنفاق المخطط (AE Curve)", "الإنفاق التوازني وتعديل المخزون", "المضاعف وميل منحنى AE", "أثر الواردات وضريبة الدخل", "اشتقاق منحنى AD من AE", "إزاحة منحنيي AE و AD معاً", "المضاعف في المدى القصير والطويل"]}, {"course": "ECON 102", "number": "29", "title": "The Business Cycle, Inflation, and Deflation", "file": "ECON102-Ch29.html", "sections": ["نظرية دورة الأعمال التقليدية", "النظريات الأربع للدورة", "دورة الأعمال الحقيقية (RBC)", "آلية RBC وقرار متى تعمل", "تضخم جذب الطلب (الأثر الأولي)", "تعديل الأجور ودوامة الطلب", "تضخم دفع التكاليف (Stagflation)", "استجابة الفيدرالي ودوامة التكاليف", "التضخم المتوقع والتوقعات الرشيدة", "الانكماش ونظرية كمية النقود", "منحنى فيليبس (SRPC & LRPC)"]}, {"course": "ECON 102", "number": "30", "title": "Fiscal Policy", "file": "ECON102-Ch30.html", "sections": ["الميزانية الفيدرالية وميزانية 2022", "تاريخ الميزانية والدين والولايات", "ضريبة الدخل وسوق العمل", "ضرائب الإنفاق ورأس المال ولافر", "السياسة المالية التلقائية", "الرصيد الدوري والهيكلي (2020)", "التحفيز التقديري والمزاحمة", "إغلاق الفجوة الركودية (Fig. 30.11)", "حدود السياسة والفجوات الزمنية"]}, {"course": "ECON 102", "number": "31", "title": "Monetary Policy", "file": "ECON102-Ch31.html", "sections": ["تفويض الفيدرالي والإطار", "الأهداف التشغيلية: الأسعار والتوظيف", "الأدوات وقرارات الفائدة", "احتياطيات محدودة ووفيرة", "سوق الاحتياطيات (محدودة)", "التوسع والانكماش", "الممر وتحقيق الهدف", "آلية الانتقال", "محاربة الركود والتضخم", "أزمة 2008 والفائدة السعودية"]}, {"course": "MGT 310", "number": "09", "title": "Personality and Cultural Values", "file": "MGT310-Ch09.html", "sections": ["الشخصية والقيم الثقافية ونموذج OB", "Big Five: الضمير والتوافق والانبساط", "العصابية والضغط ومركز التحكم", "الانفتاح والإبداع وتغير السمات بالعمر", "تصنيفات MBTI ونموذج RIASEC", "القيم الثقافية وأبعاد هوفستيد الستة", "مشروع GLOBE (9) والجماعية بالعمل", "الأداء المعتاد والأقصى والالتزام", "اختبارات الشخصية والنزاهة (Integrity)"]}, {"course": "MGT 310", "number": "10", "title": "Ability", "file": "MGT310-Ch10.html", "sections": ["القدرة والمهارة ونموذج OB", "المعرفية: اللفظية والكمية", "الاستدلال والمكانية والإدراكية", "العامل العام (g-Factor) والذكاء", "الذكاء العاطفي (EI) وأبعاده الأربعة", "تطبيقات EI والجانب المظلم وقياسه", "القدرات الجسدية (5 فئات · 19 فرعاً)", "ملاءمة القدرة للوظيفة وسيناريو الطوارئ", "الأثر الإحصائي واختبار وندرليك"]}, {"course": "MGT 310", "number": "11", "title": "Teams: Characteristics and Diversity", "file": "MGT310-Ch11.html", "sections": ["الفريق، الأنواع الخمسة والتفاوتات", "مراحل التطور والتوازن المتقطع", "الاعتماد المهماتي (4 مستويات)", "الأهداف والرسالة والنتائج والسيناريو", "تكوين الفريق والأدوار الـ 18", "قدرات الأعضاء والشخصية (ACE)", "تنوع الفريق والتحيزات والشمول", "الحجم المثالي وخريطة الفصل", "الأثر الإحصائي واستدامة الفريق"]}, {"course": "MGT 310", "number": "12", "title": "Teams: Processes and Communication", "file": "MGT310-Ch12.html", "sections": ["عمليات الفريق والتآزر والخسارة", "الإبداع، العصف الذهني، و IDEO", "اتخاذ القرار وعبور الحدود", "عمليات العمل الجماعي والصراع", "عملية التواصل والضوضاء والثراء", "شبكات التواصل والمركزية", "حالات الفريق (Cohesion·Potency·TM)", "الأثر الإحصائي وخريطة الفصل", "تدريب الفرق (KSAs·Cross-Training)"]}, {"course": "MGT 310", "number": "13", "title": "Leadership: Power & Negotiation", "file": "MGT310-Ch13.html", "sections": ["القيادة، القوة، وأنواعها الخمسة", "الإرشادات، المقاييس، والعوامل الظرفية", "استخدام التأثير والتكتيكات العشرة", "الاستجابات الثلاث للتأثير", "السياسات التنظيمية والمهارة السياسية", "إدارة الصراع والأساليب الخمسة", "التفاوض، BATNA، والانحيازات", "الخريطة الشاملة والأثر الإحصائي", "التطبيق: تسوية النزاعات البديلة (ADR)"]}, {"course": "MGT 310", "number": "14", "title": "Leadership: Styles & Behaviors", "file": "MGT310-Ch14.html", "sections": ["القيادة ومقاييس الفاعلية", "نظرية LMX (Role-Taking/Making)", "الفاعلية مقابل البروز والسمات", "أساليب القرار و Time-Driven", "هيكلة العمل والاهتمام بالموظفين", "نظرية دورة الحياة (Life Cycle)", "القيادة التحويلية (Four I's)", "الأثر الإحصائي والتدريب ($169B)"]}, {"course": "MGT 310", "number": "15", "title": "Organizational Structure", "file": "MGT310-Ch15.html", "sections": ["الهيكل والخريطة التنظيمية", "التخصص، القيادة، ونطاق الإشراف", "المركزية والرسمية والتمكين", "الآلي vs العضوي وعوامل التصميم", "البسيط، الوظيفي، ومتعدد القطاعات", "الهيكل المصفوفي وخريطة الفصل", "إعادة الهيكلة والناجون من التسريح"]}, {"course": "MGT 310", "number": "16", "title": "Organizational Culture", "file": "MGT310-Ch16.html", "sections": ["الثقافة التنظيمية ونموذج OB", "مكونات الثقافة (نموذج البصلة)", "الأنواع العامة (التضامن × الاجتماعية)", "الأنواع المحددة وعملية الخدمة", "قوة الثقافة والفرعية والمضادة", "الحفاظ على الثقافة: ASA والتنشئة", "تغيير الثقافة والخريطة الشاملة", "ملاءمة الفرد (P-O Fit) والتكتيكات"]}, {"course": "MIS 250", "number": "08", "title": "Securing Information Systems", "file": "MIS250-Ch08.html", "sections": ["الأمن والضوابط وثغرات الشبكة والواي فاي", "البرمجيات الخبيثة وحقن SQL والفدية", "المخترقون وSpoofing وDoS/DDoS", "التسريب والتصيد والحرب وثغرات Zero-Day", "القيمة القانونية والقوانين والتحقيق الجنائي", "الضوابط وتقييم المخاطر والسياسة وAUP", "التعافي من الكوارث واستمرارية الأعمال والتدقيق", "IAM وZero Trust وجدار الحماية وIDS/IPS", "التشفير وPKI والبلوك تشين والمرونة الرقمية"]}, {"course": "MIS 250", "number": "09", "title": "Enterprise Applications (ERP, SCM, CRM)", "file": "MIS250-Ch09.html", "sections": ["الصورة الكبيرة وحالة Lenzing", "نظم المؤسسات (ERP) وقاعدة البيانات", "أفضل الممارسات والقيمة التجارية للـ ERP", "سلسلة التوريد ومكوناتها (Nike)", "JIT والمخزون الاحتياطي وتأثير السوط", "برمجيات SCM و Push مقابل Pull", "CRM ونقاط الاتصال و SFA والتسويق", "PRM/ERM و التشغيلي/التحليلي و CLTV", "التحديات والجيل القادم والمسار المهني"]}, {"course": "MIS 250", "number": "10", "title": "E-commerce: Digital Markets, Digital Goods", "file": "MIS250-Ch10.html", "sections": ["التجارة الإلكترونية اليوم (Social, Mobile, Local)", "السمات الثماني الفريدة للتجارة الإلكترونية", "الأسواق الرقمية، إلغاء الوسطاء، والسلع الرقمية", "أنواع التجارة الإلكترونية ونماذج الأعمال", "نماذج الإيرادات في التجارة الإلكترونية", "التسويق السلوكي والتجارة الاجتماعية", "التجارة بين الشركات (B2B) ونظام EDI", "التجارة المتنقلة (M-commerce) والدفع", "بناء الحضور الإلكتروني والجدول الزمني"]}, {"course": "MIS 250", "number": "11", "title": "Improving Decision Making & Managing AI", "file": "MIS250-Ch11.html", "sections": ["أنواع القرارات ومراحل سيمون الأربع", "ذكاء الأعمال BI/BA وVR وAR", "قدرات BI الست والتحليلات وGIS", "مستخدمو BI وDSS وبطاقة الأداء", "الذكاء الاصطناعي والأنظمة الخبيرة", "تعلم الآلة (الموجّه وغير الموجّه)", "الشبكات العصبية والتعلم العميق والجينية", "NLP والرؤية والروبوتات والوكلاء", "كيف يساعدك MIS في مسارك المهني"]}, {"course": "MIS 250", "number": "12", "title": "Business Case & Managing Projects", "file": "MIS250-Ch12.html", "sections": ["حالة الأساسية ودراسة الجدوى (7 عوامل)", "خطة IS والمحفظة والتقييم الموزون", "التكاليف والفوائد وTCO والموازنة", "تحليل وتصميم النظم والاختبار والتحويل", "SDLC والنمذجة وتطوير المستخدم", "الحزم الجاهزة وSaaS وOutsourcing", "الجوال وRAD وAgile وMcAfee", "إدارة المشاريع وGantt/PERT وSauder", "كيف يساعدك MIS في مسارك المهني"]}]</script>
+<script>
+const chapters = JSON.parse(document.querySelector('#catalog').textContent);
+const byId = id => document.getElementById(id);
+const progressKey = 'dhaiem-study-hub-v1';
+let saved = [];
+try {
+  const previous = JSON.parse(localStorage.getItem(progressKey) || '[]');
+  if (Array.isArray(previous)) saved = previous;
+} catch {}
+const completed = new Set(saved);
+let course = 'all';
+let pending = false;
+
+function make(tag, value, className) {
+  const element = document.createElement(tag);
+  if (value) element.textContent = value;
+  if (className) element.className = className;
+  return element;
+}
+
+function renderChapters() {
+  const words = byId('search').value.toLowerCase().trim().split(/\s+/);
+  const cards = [...byId('chapters').children];
+  let count = 0;
+  chapters.forEach((chapter, index) => {
+    const reviewed = completed.has(chapter.file);
+    const text = [chapter.course, chapter.number, chapter.title, ...chapter.sections].join(' ').toLowerCase();
+    const visible = (course === 'all' || course === chapter.course) &&
+      (!pending || !reviewed) && words.every(word => text.includes(word));
+    cards[index].hidden = !visible;
+    count += Number(visible);
+    const button = cards[index].querySelector('button');
+    button.textContent = reviewed ? '✓ تمت المراجعة' : 'علّم كمراجَع';
+    button.setAttribute('aria-pressed', reviewed);
+  });
+  const reviewed = chapters.filter(chapter => completed.has(chapter.file)).length;
+  byId('progress').textContent = `راجعت ${reviewed} من ${chapters.length} فصل`;
+  byId('result').textContent = count ? `${count} فصل` : 'ما لقينا فصل يطابق البحث. جرّب كلمة ثانية أو غيّر المادة.';
+}
+
+for (const chapter of chapters) {
+  const card = make('article', '', 'card');
+  const label = make('small', `${chapter.course} · Chapter ${chapter.number}`, 'eyebrow');
+  label.dir = 'ltr';
+  const title = make('h3', chapter.title);
+  title.dir = 'ltr';
+  const details = make('details');
+  const list = make('ol');
+  for (const topic of chapter.sections) list.append(make('li', topic));
+  details.append(make('summary', 'مواضيع الفصل'), list);
+  const actions = make('div', '', 'actions');
+  const open = make('a', 'افتح الفصل ↗', 'action primary');
+  open.href = chapter.file;
+  const mark = make('button');
+  mark.type = 'button';
+  mark.addEventListener('click', () => {
+    if (completed.has(chapter.file)) completed.delete(chapter.file);
+    else completed.add(chapter.file);
+    try { localStorage.setItem(progressKey, JSON.stringify([...completed])); } catch {}
+    renderChapters();
+    if (card.hidden) byId('pending').focus();
+  });
+  actions.append(open, mark);
+  card.append(label, title, details, actions);
+  byId('chapters').append(card);
+}
+
+const filters = [...document.querySelectorAll('[data-course]')];
+for (const button of filters) button.addEventListener('click', () => {
+  course = button.dataset.course;
+  for (const filter of filters) filter.setAttribute('aria-pressed', filter === button);
+  renderChapters();
+});
+byId('pending').addEventListener('click', event => {
+  pending = !pending;
+  event.currentTarget.setAttribute('aria-pressed', pending);
+  renderChapters();
+});
+byId('search').addEventListener('input', renderChapters);
+renderChapters();
+
+const questions = [
+  {course:'ECON 102 · Ch. 28', text:'The AE slope is 0.75. What is the expenditure multiplier?', options:['0.75','1.33','4'], correct:2, explanation:'1 ÷ (1 − 0.75) = 4.', file:'ECON102-Ch28.html#s6'},
+  {course:'MGT 310 · Ch. 11', text:'Each team member passes their output to the next member. What type of interdependence is this?', options:['Sequential','Pooled','Reciprocal'], correct:0, explanation:'The work moves in a fixed order, with each step depending on the previous step.', file:'MGT310-Ch11.html#s3'},
+  {course:'MIS 250 · Ch. 09', text:'Demand changes slightly, but order swings grow upstream. What is this called?', options:['Pull-based model','Bullwhip effect','Customer lifetime value'], correct:1, explanation:'The bullwhip effect amplifies demand changes farther up the supply chain.', file:'MIS250-Ch09.html'}
+];
+const answers = new Map();
+questions.forEach((question, index) => {
+  const box = make('fieldset', '', 'card');
+  box.dir = 'ltr';
+  box.append(make('legend', question.course), make('p', question.text));
+  const feedback = make('p', '', 'feedback');
+  feedback.setAttribute('role', 'status');
+  question.options.forEach((option, choice) => {
+    const label = make('label', '', 'option');
+    const radio = make('input');
+    radio.type = 'radio';
+    radio.name = `question-${index}`;
+    radio.addEventListener('change', () => {
+      const correct = choice === question.correct;
+      answers.set(index, correct);
+      feedback.textContent = `${correct ? 'Correct. ' : 'Try again. '}${correct ? question.explanation : ''}`;
+      byId('score').textContent = `${[...answers.values()].filter(Boolean).length} من ${questions.length}`;
+    });
+    label.append(radio, document.createTextNode(option));
+    box.append(label);
+  });
+  const review = make('a', 'Review chapter ↗');
+  review.href = question.file;
+  box.append(feedback, review);
+  byId('questions').append(box);
+});
+</script>
+</body>
+</html>

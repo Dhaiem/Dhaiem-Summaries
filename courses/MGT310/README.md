@@ -63,3 +63,67 @@
 7. تطبيق عملي: تدريب الفرق (Training Teams) والسيناريو
 
 </details>
+
+<details>
+<summary><b>13 · Leadership: Power & Negotiation</b></summary>
+
+[Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch13.html) · [View source](../../MGT310-Ch13.html)
+
+1. القيادة، القوة، وأنواعها الخمسة
+2. الإرشادات، المقاييس، والعوامل الظرفية
+3. استخدام التأثير والتكتيكات العشرة
+4. الاستجابات الثلاث للتأثير
+5. السياسات التنظيمية والمهارة السياسية
+6. إدارة الصراع والأساليب الخمسة
+7. التفاوض، BATNA، والانحيازات
+8. الخريطة الشاملة والأثر الإحصائي
+9. التطبيق: تسوية النزاعات البديلة (ADR)
+
+</details>
+
+<details>
+<summary><b>14 · Leadership: Styles & Behaviors</b></summary>
+
+[Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch14.html) · [View source](../../MGT310-Ch14.html)
+
+1. القيادة ومقاييس الفاعلية
+2. نظرية LMX (Role-Taking/Making)
+3. الفاعلية مقابل البروز والسمات
+4. أساليب القرار و Time-Driven
+5. هيكلة العمل والاهتمام بالموظفين
+6. نظرية دورة الحياة (Life Cycle)
+7. القيادة التحويلية (Four I's)
+8. الأثر الإحصائي والتدريب ($169B)
+
+</details>
+
+<details>
+<summary><b>15 · Organizational Structure</b></summary>
+
+[Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch15.html) · [View source](../../MGT310-Ch15.html)
+
+1. الهيكل والخريطة التنظيمية
+2. التخصص، القيادة، ونطاق الإشراف
+3. المركزية والرسمية والتمكين
+4. الآلي vs العضوي وعوامل التصميم
+5. البسيط، الوظيفي، ومتعدد القطاعات
+6. الهيكل المصفوفي وخريطة الفصل
+7. إعادة الهيكلة والناجون من التسريح
+
+</details>
+
+<details>
+<summary><b>16 · Organizational Culture</b></summary>
+
+[Download](https://github.com/Dhaiem/Dhaiem-Summaries/raw/refs/heads/main/MGT310-Ch16.html) · [View source](../../MGT310-Ch16.html)
+
+1. الثقافة التنظيمية ونموذج OB
+2. مكونات الثقافة (نموذج البصلة)
+3. الأنواع العامة (التضامن × الاجتماعية)
+4. الأنواع المحددة وعملية الخدمة
+5. قوة الثقافة والفرعية والمضادة
+6. الحفاظ على الثقافة: ASA والتنشئة
+7. تغيير الثقافة والخريطة الشاملة
+8. ملاءمة الفرد (P-O Fit) والتكتيكات
+
+</details>
